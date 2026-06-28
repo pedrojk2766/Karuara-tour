@@ -1,98 +1,33 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Karuara Tour - Descubra a Arte de Viajar</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Karuara Tour — Início</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.css">
 </head>
-<body>
-    <nav class="navbar">
-        <div class="navbar-container">
-            <div class="logo-nav">Karuara Tour</div>
-            <ul class="nav-links">
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="sobre.html">Sobre</a></li>
-                <li><a href="pacotes.html">Pacotes</a></li>
-                <li><a href="reservas.html">Reservas</a></li>
-                <li><a href="faq.html">FAQ</a></li>
-                <li><a href="galeria.html">Galeria</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <main class="home-container">
-        <section class="hero-home">
-            <div class="hero-logo">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" class="main-logo-svg">
-                    <g class="water-waves">
-                        <path d="M 50 380 Q 80 360 110 380 Q 140 400 170 380 Q 200 360 230 380 Q 260 400 290 380 Q 320 360 350 380" stroke="#2D5A4D" stroke-width="12" fill="none" stroke-linecap="round"/>
-                        <path d="M 40 410 Q 75 385 110 410 Q 145 435 180 410 Q 215 385 250 410 Q 285 435 320 410 Q 355 385 390 410" stroke="#2D5A4D" stroke-width="12" fill="none" stroke-linecap="round"/>
-                        <path d="M 30 440 Q 70 410 110 440 Q 150 470 190 440 Q 230 410 270 440 Q 310 470 350 440 Q 390 410 430 440" stroke="#2D5A4D" stroke-width="12" fill="none" stroke-linecap="round"/>
-                    </g>
-                    <g class="hands-plants">
-                        <path d="M 80 320 Q 70 300 75 270" stroke="#2D5A4D" stroke-width="14" fill="none" stroke-linecap="round"/>
-                        <path d="M 80 320 Q 75 290 85 250" stroke="#2D5A4D" stroke-width="14" fill="none" stroke-linecap="round"/>
-                        <path d="M 80 320 Q 82 285 95 240" stroke="#2D5A4D" stroke-width="14" fill="none" stroke-linecap="round"/>
-                        <path d="M 320 320 Q 330 300 325 270" stroke="#2D5A4D" stroke-width="14" fill="none" stroke-linecap="round"/>
-                        <path d="M 320 320 Q 325 290 315 250" stroke="#2D5A4D" stroke-width="14" fill="none" stroke-linecap="round"/>
-                        <path d="M 320 320 Q 318 285 305 240" stroke="#2D5A4D" stroke-width="14" fill="none" stroke-linecap="round"/>
-                    </g>
-                    <g class="snake">
-                        <path d="M 200 80 Q 180 130 190 180 Q 200 220 180 260" stroke="#C85A3A" stroke-width="28" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-                        <ellipse cx="170" cy="70" rx="20" ry="16" fill="#C85A3A"/>
-                        <polygon points="145,70 130,65 130,75" fill="#C85A3A"/>
-                        <circle cx="175" cy="68" r="3" fill="white"/>
-                        <line x1="185" y1="140" x2="200" y2="140" stroke="white" stroke-width="3"/>
-                        <line x1="182" y1="165" x2="202" y2="165" stroke="white" stroke-width="3"/>
-                        <line x1="180" y1="190" x2="205" y2="190" stroke="white" stroke-width="3"/>
-                        <line x1="175" y1="220" x2="205" y2="220" stroke="white" stroke-width="3"/>
-                    </g>
-                    <g class="vase">
-                        <ellipse cx="200" cy="260" rx="60" ry="50" fill="none" stroke="#C85A3A" stroke-width="4"/>
-                        <ellipse cx="200" cy="215" rx="60" ry="12" fill="none" stroke="#C85A3A" stroke-width="4"/>
-                        <path d="M 260 235 Q 290 250 290 270" stroke="#C85A3A" stroke-width="4" fill="none" stroke-linecap="round"/>
-                        <path d="M 190 260 Q 185 255 190 250 Q 195 255 190 260" fill="#C85A3A"/>
-                    </g>
-                    <g class="sun">
-                        <circle cx="280" cy="60" r="28" fill="#D4941E"/>
-                        <line x1="280" y1="20" x2="280" y2="0" stroke="#D4941E" stroke-width="6" stroke-linecap="round"/>
-                        <line x1="280" y1="120" x2="280" y2="100" stroke="#D4941E" stroke-width="6" stroke-linecap="round"/>
-                        <line x1="340" y1="60" x2="360" y2="60" stroke="#D4941E" stroke-width="6" stroke-linecap="round"/>
-                        <line x1="220" y1="60" x2="200" y2="60" stroke="#D4941E" stroke-width="6" stroke-linecap="round"/>
-                        <line x1="320" y1="20" x2="335" y2="5" stroke="#D4941E" stroke-width="6" stroke-linecap="round"/>
-                        <line x1="240" y1="100" x2="225" y2="115" stroke="#D4941E" stroke-width="6" stroke-linecap="round"/>
-                        <line x1="320" y1="100" x2="335" y2="115" stroke="#D4941E" stroke-width="6" stroke-linecap="round"/>
-                        <line x1="240" y1="20" x2="225" y2="5" stroke="#D4941E" stroke-width="6" stroke-linecap="round"/>
-                    </g>
-                    <g class="moon">
-                        <circle cx="320" cy="130" r="16" fill="#D4941E"/>
-                        <circle cx="326" cy="125" r="16" fill="#F5EFE6"/>
-                    </g>
-                    <g class="decorative-dots">
-                        <circle cx="120" cy="340" r="5" fill="#D4941E"/>
-                        <circle cx="280" cy="360" r="5" fill="#D4941E"/>
-                        <circle cx="350" cy="300" r="5" fill="#D4941E"/>
-                        <circle cx="100" cy="200" r="4" fill="#D4941E"/>
-                        <circle cx="300" cy="250" r="4" fill="#D4941E"/>
-                    </g>
-                </svg>
-            </div>
-            <div class="hero-text">
-                <h1 class="hero-title">KARUARA<br>TOUR</h1>
-                <p class="hero-subtitle">DESCUBRA A ARTE DE VIAJAR</p>
-            </div>
-        </section>
-
-        <section class="cta-section">
-            <a href="pacotes.html" class="cta-button primary">Explorar Pacotes</a>
-            <a href="sobre.html" class="cta-button secondary">Saiba Mais</a>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <p>&copy; 2024 Karuara Tour. Transformando viagens em experiências culturais.</p>
-    </footer>
+<body class="landing">
+  <header class="hero">
+    <div class="hero-inner">
+      <!-- Replace assets/images/logo.png with the exact image you provided -->
+      <img src="/assets/images/logo.png" alt="Karuara Tour" class="logo">
+      <p class="tag">DESCUBRA A ARTE DE VIAJAR</p>
+      <nav class="actions">
+        <a class="btn primary" href="/pacotes.html">Nossos Pacotes</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="intro container">
+      <h2>Transformando viagens em experiências culturais</h2>
+      <p>Esta página foi criada para reproduzir fielmente a arte que você enviou. Suba as imagens originais em /assets/images/ para que o visual fique idêntico ao material fornecido.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <small>© Karuara Tour</small>
+    </div>
+  </footer>
 </body>
 </html>

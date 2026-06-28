@@ -1,0 +1,33 @@
+/* styles for Karuara static landing and poster pages */
+:root{
+  --bg:#fbf0e9; /* light peach similar to reference */
+  --accent:#b94b2d; /* terracotta */
+  --green:#1f5b44; /* deep green */
+  --gold:#e0a021;
+  --container-width:1100px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:Montserrat,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;color:#224; background:var(--bg)}
+.container{max-width:var(--container-width);margin:0 auto;padding:0 20px}
+.hero{display:flex;align-items:center;justify-content:center;min-height:80vh}
+.hero-inner{text-align:center}
+.logo{max-width:420px;width:70%;height:auto;display:block;margin:0 auto}
+.tag{margin-top:22px;color:var(--green);font-family:Merriweather,serif;font-weight:700;letter-spacing:1px}
+.actions{margin-top:28px}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;text-decoration:none;color:white;font-weight:700}
+.btn.primary{background:var(--green)}
+.intro{padding:40px 0;text-align:center}
+.intro h2{color:var(--accent);font-family:Merriweather,serif}
+.poster-main{padding:30px 0 80px}
+.poster-wrap{display:flex;justify-content:center}
+.poster-image{width:100%;max-width:900px;height:auto;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,0.08)}
+.site-footer{padding:30px 0;text-align:center;color:#6b6b6b}
+.back{display:inline-block;margin-top:12px;color:var(--green);text-decoration:none}
+
+/* Responsive tweaks: keep faithful look but adapt for small devices */
+@media (max-width:600px){
+  .logo{width:90%;max-width:320px}
+  .container{padding:0 12px}
+  .poster-image{max-width:100%;border-radius:4px}
+}
