@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Karuara Tour</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo-nav">Karuara Tour</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="pacotes.html">Pacotes</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+                <li><a href="contato.html" class="active">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="contato-container">
+        <section class="page-header">
+            <h1>Entre em Contato</h1>
+            <p>Estamos prontos para ajudar você</p>
+        </section>
+
+        <section class="contato-content">
+            <div class="contato-form-section">
+                <h2>Formulário de Contato</h2>
+                <form id="contatoForm">
+                    <div class="form-group">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" id="telefone" name="telefone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="assunto">Assunto</label>
+                        <input type="text" id="assunto" name="assunto" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Enviar Mensagem</button>
+                </form>
+            </div>
+
+            <div class="contato-info">
+                <h2>Informações de Contato</h2>
+                
+                <div class="info-block">
+                    <h3>📍 Endereço</h3>
+                    <p>Embu das Artes, São Paulo - SP<br>Brasil</p>
+                </div>
+
+                <div class="info-block">
+                    <h3>📞 Telefone</h3>
+                    <p>(11) 98765-4321<br>(11) 3333-4321</p>
+                </div>
+
+                <div class="info-block">
+                    <h3>✉️ Email</h3>
+                    <p>contato@karuara.tour<br>reservas@karuara.tour</p>
+                </div>
+
+                <div class="info-block">
+                    <h3>🕐 Horário de Funcionamento</h3>
+                    <p>Segunda a Sexta: 9h - 18h<br>Sábado e Domingo: 10h - 16h</p>
+                </div>
+
+                <div class="social-links">
+                    <h3>Siga-nos</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">Instagram</a>
+                        <a href="#" class="social-icon">Facebook</a>
+                        <a href="#" class="social-icon">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Karuara Tour. Transformando viagens em experiências culturais.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
